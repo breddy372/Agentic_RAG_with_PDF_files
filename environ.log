@@ -1,0 +1,153 @@
+2026-02-24 18:55:10,506 - src.services.llm_client - INFO - Generating response for input: Hi
+2026-02-24 19:29:51,726 - __main__ - INFO - Processing: Benefit_Options.pdf
+2026-02-24 19:29:51,816 - __main__ - INFO - Finished processing Benefit_Options.pdf
+2026-02-24 19:29:51,816 - __main__ - INFO - Processing: employee_handbook.pdf
+2026-02-24 19:29:51,910 - __main__ - INFO - Finished processing employee_handbook.pdf
+2026-02-24 19:29:51,910 - __main__ - INFO - Processing: Financial Market Analysis Report 2023.pdf
+2026-02-24 19:29:51,954 - __main__ - INFO - Finished processing Financial Market Analysis Report 2023.pdf
+2026-02-24 19:29:51,955 - __main__ - INFO - Processing: Northwind_Health_Plus_Benefits_Details.pdf
+2026-02-24 19:29:52,715 - __main__ - INFO - Finished processing Northwind_Health_Plus_Benefits_Details.pdf
+2026-02-24 19:29:52,716 - __main__ - INFO - Processing: PerksPlus.pdf
+2026-02-24 19:29:52,752 - __main__ - INFO - Finished processing PerksPlus.pdf
+2026-02-24 19:29:52,753 - __main__ - INFO - Processing: role_library.pdf
+2026-02-24 19:29:53,075 - __main__ - INFO - Finished processing role_library.pdf
+2026-02-24 19:36:54,893 - __main__ - INFO - Running OCR on existing image: Benefit_Options_page_1_img_1.jpeg
+2026-02-24 19:36:55,087 - __main__ - ERROR - Tesseract OCR not installed on the system. Skipping OCR.
+2026-02-24 19:44:57,207 - __main__ - INFO - Running OCR on existing image: Benefit_Options_page_1_img_1.jpeg
+2026-02-24 19:44:57,611 - __main__ - ERROR - Tesseract OCR not installed on the system. Skipping OCR.
+2026-02-24 19:54:54,474 - __main__ - INFO - Running OCR on existing image: Benefit_Options_page_1_img_1.jpeg
+2026-02-24 19:54:57,724 - __main__ - INFO - Running OCR on existing image: Benefit_Options_page_4_img_1.png
+2026-02-24 19:54:58,436 - __main__ - INFO - Running OCR on existing image: employee_handbook_page_1_img_1.jpeg
+2026-02-24 19:54:59,082 - __main__ - INFO - Running OCR on existing image: Northwind_Health_Plus_Benefits_Details_page_1_img_1.jpeg
+2026-02-24 19:54:59,633 - __main__ - INFO - Running OCR on existing image: PerksPlus_page_1_img_1.jpeg
+2026-02-24 19:55:00,033 - __main__ - INFO - Running OCR on existing image: role_library_page_1_img_1.jpeg
+2026-02-24 20:29:14,444 - src.utils.rag_utils - INFO - Extracted 174 documents with metadata from extracted_data
+2026-02-24 20:39:08,256 - src.utils.rag_utils - INFO - Extracted 174 documents with metadata from D:\Test Project\extracted_data
+2026-02-24 20:39:08,257 - src.services.embedding_service_faiss - INFO - Building FAISS index from 174 documents...
+2026-02-24 20:45:18,959 - src.utils.rag_utils - INFO - Extracted 174 documents with metadata from D:\Test Project\extracted_data
+2026-02-24 20:45:18,960 - src.services.embedding_service_faiss - INFO - Building FAISS index from 174 documents...
+2026-02-24 21:07:15,045 - src.utils.rag_utils - INFO - Extracted 174 documents with metadata from D:\Test Project\extracted_data
+2026-02-24 21:07:15,048 - src.services.embedding_service_faiss - INFO - Building FAISS index from 174 documents...
+2026-02-24 21:07:26,213 - src.services.embedding_service_faiss - INFO - FAISS index saved to D:\Test Project\faiss_index
+2026-02-24 21:08:37,732 - src.services.embedding_service_faiss - INFO - FAISS index loaded from D:\Test Project\faiss_index
+2026-02-24 21:08:37,765 - src.services.embedding_service_faiss - INFO - Search returned 3 results for query: 'health benefits plan...'
+2026-02-24 21:14:06,044 - src.services.embedding_service_faiss - INFO - FAISS index loaded from D:\Test Project\faiss_index
+2026-02-24 21:39:01,833 - src.services.embedding_service_faiss - INFO - FAISS index loaded from D:\Test Project\faiss_index
+2026-02-24 21:39:02,071 - src.services.embedding_service_faiss - INFO - Search returned 5 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 21:39:02,073 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'what info I can get from benefit options pdf'
+2026-02-24 21:39:02,073 - src.services.llm_client - INFO - Generating response using mistralai/Mistral-7B-Instruct-v0.3
+2026-02-24 21:39:02,314 - src.services.llm_client - ERROR - HuggingFace LLM generation failed: You must provide an api_key to work with together API or log in with `hf auth login`.
+2026-02-24 21:39:02,315 - src.core.agents.langraph_nodes - ERROR - LLM response generation failed: You must provide an api_key to work with together API or log in with `hf auth login`.
+2026-02-24 21:52:28,357 - src.services.embedding_service_faiss - INFO - FAISS index loaded from D:\Test Project\faiss_index
+2026-02-24 21:52:28,996 - src.services.embedding_service_faiss - INFO - Search returned 5 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 21:52:28,996 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'what info I can get from benefit options pdf'
+2026-02-24 21:52:28,998 - src.services.llm_client - INFO - Generating response using mistralai/Mistral-7B-Instruct-v0.3
+2026-02-24 21:52:29,235 - src.services.llm_client - ERROR - HuggingFace LLM generation failed: You must provide an api_key to work with together API or log in with `hf auth login`.
+2026-02-24 21:52:29,235 - src.core.agents.langraph_nodes - ERROR - LLM response generation failed: You must provide an api_key to work with together API or log in with `hf auth login`.
+2026-02-24 21:54:26,707 - src.services.embedding_service_faiss - INFO - FAISS index loaded from D:\Test Project\faiss_index
+2026-02-24 21:54:26,729 - src.services.embedding_service_faiss - INFO - Search returned 5 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 21:54:26,729 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'what info I can get from benefit options pdf'
+2026-02-24 21:54:26,740 - src.services.llm_client - INFO - Generating response using mistralai/Mistral-7B-Instruct-v0.3
+2026-02-24 21:54:26,963 - src.services.llm_client - ERROR - HuggingFace LLM generation failed: Model mistralai/Mistral-7B-Instruct-v0.3 is not supported for task text-generation and provider together. Supported task: conversational.
+2026-02-24 21:54:26,963 - src.core.agents.langraph_nodes - ERROR - LLM response generation failed: Model mistralai/Mistral-7B-Instruct-v0.3 is not supported for task text-generation and provider together. Supported task: conversational.
+2026-02-24 21:55:18,686 - src.services.embedding_service_faiss - INFO - FAISS index loaded from D:\Test Project\faiss_index
+2026-02-24 21:55:18,721 - src.services.embedding_service_faiss - INFO - Search returned 5 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 21:55:18,721 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'what info I can get from benefit options pdf'
+2026-02-24 21:55:18,724 - src.services.llm_client - INFO - Generating response using mistralai/Mistral-7B-Instruct-v0.3
+2026-02-24 21:55:19,064 - src.services.llm_client - ERROR - HuggingFace LLM generation failed: (Request ID: Root=1-699dd0f0-15824da32a882ab123da56d1;5c0e4485-dd26-4699-be8a-a069ce549571)
+
+Bad request:
+{'message': "The requested model 'mistralai/Mistral-7B-Instruct-v0.3' is not a chat model.", 'type': 'invalid_request_error', 'param': 'model', 'code': 'model_not_supported'}
+2026-02-24 21:55:19,064 - src.core.agents.langraph_nodes - ERROR - LLM response generation failed: (Request ID: Root=1-699dd0f0-15824da32a882ab123da56d1;5c0e4485-dd26-4699-be8a-a069ce549571)
+
+Bad request:
+{'message': "The requested model 'mistralai/Mistral-7B-Instruct-v0.3' is not a chat model.", 'type': 'invalid_request_error', 'param': 'model', 'code': 'model_not_supported'}
+2026-02-24 21:56:24,314 - src.services.embedding_service_faiss - INFO - FAISS index loaded from D:\Test Project\faiss_index
+2026-02-24 21:56:24,350 - src.services.embedding_service_faiss - INFO - Search returned 5 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 21:56:24,350 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'what info I can get from benefit options pdf'
+2026-02-24 21:56:24,351 - src.services.llm_client - INFO - Generating response using HuggingFaceH4/zephyr-7b-beta
+2026-02-24 21:56:24,660 - src.services.llm_client - ERROR - HuggingFace LLM generation failed: (Request ID: Root=1-699dd131-082abfd17025036a4f843b2d;e84e9715-453a-4f34-a0d9-1a88cff72af6)
+
+Bad request:
+{'message': "The requested model 'HuggingFaceH4/zephyr-7b-beta' is not supported by any provider you have enabled.", 'type': 'invalid_request_error', 'param': 'model', 'code': 'model_not_supported'}
+2026-02-24 21:56:24,660 - src.core.agents.langraph_nodes - ERROR - LLM response generation failed: (Request ID: Root=1-699dd131-082abfd17025036a4f843b2d;e84e9715-453a-4f34-a0d9-1a88cff72af6)
+
+Bad request:
+{'message': "The requested model 'HuggingFaceH4/zephyr-7b-beta' is not supported by any provider you have enabled.", 'type': 'invalid_request_error', 'param': 'model', 'code': 'model_not_supported'}
+2026-02-24 21:59:36,045 - src.services.embedding_service_faiss - INFO - FAISS index loaded from D:\Test Project\faiss_index
+2026-02-24 21:59:36,263 - src.services.embedding_service_faiss - INFO - Search returned 5 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 21:59:36,271 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'what info I can get from benefit options pdf'
+2026-02-24 21:59:36,272 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 21:59:40,635 - src.services.llm_client - INFO - Response generated successfully (1020 chars)
+2026-02-24 21:59:40,643 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-02-24 22:04:20,531 - src.utils.rag_utils - INFO - Extracted 174 documents with metadata from D:\Test Project\extracted_data
+2026-02-24 22:04:20,534 - src.services.embedding_service_faiss - INFO - Building FAISS index from 174 documents...
+2026-02-24 22:04:29,019 - src.services.embedding_service_faiss - INFO - Building BM25 index from 174 documents...
+2026-02-24 22:04:29,081 - src.services.embedding_service_faiss - INFO - FAISS + BM25 indexes saved to D:\Test Project\faiss_index
+2026-02-24 22:04:32,656 - src.services.embedding_service_faiss - INFO - FAISS + BM25 indexes loaded from D:\Test Project\faiss_index
+2026-02-24 22:04:32,677 - src.services.embedding_service_faiss - INFO - [DENSE] Search returned 3 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 22:04:32,686 - src.services.embedding_service_faiss - INFO - [SPARSE] Search returned 3 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 22:04:32,700 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 3 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 22:08:54,307 - src.services.embedding_service_faiss - INFO - FAISS + BM25 indexes loaded from D:\Test Project\faiss_index
+2026-02-24 22:08:54,313 - __main__ - INFO - Starting Workflow Agent...
+2026-02-24 22:10:57,171 - src.services.embedding_service_faiss - INFO - FAISS + BM25 indexes loaded from D:\Test Project\faiss_index
+2026-02-24 22:10:57,210 - __main__ - INFO - Starting Workflow Agent...
+2026-02-24 22:11:25,253 - src.services.embedding_service_faiss - INFO - FAISS + BM25 indexes loaded from D:\Test Project\faiss_index
+2026-02-24 22:12:01,044 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 5 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 22:12:01,044 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'what info I can get from benefit options pdf'
+2026-02-24 22:12:01,046 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 22:12:05,994 - src.services.llm_client - INFO - Response generated successfully (1392 chars)
+2026-02-24 22:12:05,994 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-02-24 22:15:51,587 - src.services.embedding_service_faiss - INFO - FAISS + BM25 indexes loaded from D:\Test Project\faiss_index
+2026-02-24 22:15:51,597 - __main__ - INFO - Starting Workflow Agent...
+2026-02-24 22:18:02,402 - src.services.embedding_service_faiss - INFO - FAISS + BM25 indexes loaded from D:\Test Project\faiss_index
+2026-02-24 22:18:02,411 - __main__ - INFO - Starting Workflow Agent...
+2026-02-24 22:18:58,519 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 5 results for query: 'what info I can get from benefit options pdf...'
+2026-02-24 22:18:58,520 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'what info I can get from benefit options pdf'
+2026-02-24 22:18:58,521 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 22:19:06,762 - src.services.llm_client - INFO - Response generated successfully (1973 chars)
+2026-02-24 22:19:06,762 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-02-24 22:19:58,677 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 5 results for query: 'My name is Bhargav ...'
+2026-02-24 22:19:58,677 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'My name is Bhargav '
+2026-02-24 22:19:58,680 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 22:20:01,250 - src.services.llm_client - INFO - Response generated successfully (515 chars)
+2026-02-24 22:20:01,251 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-02-24 22:20:24,485 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 5 results for query: 'Whats my name ...'
+2026-02-24 22:20:24,491 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'Whats my name '
+2026-02-24 22:20:24,492 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 22:20:26,041 - src.services.llm_client - INFO - Response generated successfully (206 chars)
+2026-02-24 22:20:26,041 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-02-24 22:23:13,748 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 5 results for query: 'What information is available in the benefit options pdf?...'
+2026-02-24 22:23:13,750 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'What information is available in the benefit options pdf?'
+2026-02-24 22:23:13,751 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 22:23:15,624 - src.services.llm_client - INFO - Response generated successfully (290 chars)
+2026-02-24 22:23:15,629 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-02-24 22:23:19,709 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 5 results for query: 'Can you summarize the vision coverage details from that plan?...'
+2026-02-24 22:23:19,712 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'Can you summarize the vision coverage details from that plan?'
+2026-02-24 22:23:19,712 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 22:23:22,107 - src.services.llm_client - INFO - Response generated successfully (328 chars)
+2026-02-24 22:23:22,107 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-02-24 22:23:26,158 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 5 results for query: 'What was the very first question I asked you in this conversation?...'
+2026-02-24 22:23:26,163 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'What was the very first question I asked you in this conversation?'
+2026-02-24 22:23:26,164 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 22:23:27,596 - src.services.llm_client - INFO - Response generated successfully (100 chars)
+2026-02-24 22:23:27,596 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-02-24 22:28:03,106 - src.services.embedding_service_faiss - INFO - FAISS + BM25 indexes loaded from D:\Test Project\faiss_index
+2026-02-24 22:28:03,114 - __main__ - INFO - Starting Workflow Agent...
+2026-02-24 22:28:40,106 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 5 results for query: 'What information is available in the benefit options pdf?...'
+2026-02-24 22:28:40,107 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'What information is available in the benefit options pdf?'
+2026-02-24 22:28:40,108 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 22:28:42,278 - src.services.llm_client - INFO - Response generated successfully (333 chars)
+2026-02-24 22:28:42,278 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-02-24 22:28:46,374 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 5 results for query: 'Can you summarize the vision coverage details from that plan?...'
+2026-02-24 22:28:46,374 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'Can you summarize the vision coverage details from that plan?'
+2026-02-24 22:28:46,376 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 22:28:49,700 - src.services.llm_client - INFO - Response generated successfully (874 chars)
+2026-02-24 22:28:49,700 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-02-24 22:28:53,758 - src.services.embedding_service_faiss - INFO - [HYBRID] Search returned 5 results for query: 'What was the very first question I asked you in this conversation?...'
+2026-02-24 22:28:53,758 - src.core.agents.langraph_nodes - INFO - Retrieved 5 context chunks for query: 'What was the very first question I asked you in this conversation?'
+2026-02-24 22:28:53,761 - src.services.llm_client - INFO - Generating response using meta-llama/Llama-3.1-8B-Instruct
+2026-02-24 22:28:56,284 - src.services.llm_client - INFO - Response generated successfully (123 chars)
+2026-02-24 22:28:56,284 - src.core.agents.langraph_nodes - INFO - Bot response generated successfully.
+2026-03-07 16:11:19,866 - src.services.embedding_service_faiss - INFO - FAISS + BM25 indexes loaded from D:\Test Project\faiss_index
+2026-03-07 16:11:19,890 - __main__ - INFO - Starting Workflow Agent...

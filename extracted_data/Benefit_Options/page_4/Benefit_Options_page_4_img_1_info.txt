@@ -1,0 +1,8 @@
+Employee’s cost per paycheck
+
+Northwind Standard Northwind Health Plus
+Employee Only $45.00 $55.00
+Employee +1 $65.00 $71.00
+Employee +2 or $78.00 $89.00
+
+more

@@ -1,0 +1,35 @@
+Deductible: A deductible is the amount of money that an employee must pay out-of-pocket 
+before the plan begins paying for covered services. Northwind Health Plus has a deductible 
+of $2,000 per year.  
+Coinsurance: Coinsurance is the percentage of the cost of a covered service that an 
+employee must pay after the deductible is met. Northwind Health Plus has a coinsurance of 
+20%.  
+Out-of-Pocket Maximum: The out-of-pocket maximum is the maximum amount of money 
+that an employee has to pay for covered services in a plan year. This amount includes the 
+deductible, coinsurance, and copayments. Northwind Health Plus has an out-of-pocket 
+maximum of $4,000 per year.  
+In-Network Provider: An in-network provider is a health care provider or facility that is 
+contracted with the insurance company. Employees who use an in-network provider will 
+have lower copayments and coinsurance amounts than those who use an out-of-network 
+provider.  
+Out-of-Network Provider: An out-of-network provider is a health care provider or facility 
+that is not contracted with the insurance company. Employees who use an out-of-network 
+provider will have higher copayments and coinsurance amounts than those who use an in-
+network provider.  
+Exceptions  
+Northwind Health Plus does have some exceptions to the rules regarding copayments, 
+deductibles, coinsurance, and out-of-pocket maximums.  
+Preventive Care: Preventive care services such as annual physicals and vaccinations are 
+covered at 100% with no copayment, deductible, or coinsurance.  
+Prescription Drugs: Prescription drugs are generally subject to a copayment, and the 
+amount varies depending on the type of drug. Generic drugs typically have a lower 
+copayment than brand-name drugs.  
+Mental Health and Substance Abuse Services: These services are subject to a copayment and 
+deductible. The copayment and deductible amounts can vary depending on the type of 
+service.  
+Emergency Services: Emergency services are subject to a copayment and deductible, but the 
+amount can vary depending on whether the services are received in-network or out-of-
+network.  
+Tips  
+• Always check to see if a provider is in-network or out-of-network before receiving 
+services.  

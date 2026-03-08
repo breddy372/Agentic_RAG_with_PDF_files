@@ -1,0 +1,44 @@
+Cryptocurrency Market Dynamics
+0
+2500
+5000
+7500
+10000
+12500
+15000
+17500
+20000
+22500
+25000
+27500
+30000
+32500
+35000
+37500
+40000
+42500
+45000
+47500
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+Nov
+Dec
+Price Fluctuations of Bitcoin and Ethereum 
+(Last 12 Months)
+Bitconin
+Ethereum
+Cryptocurrencies have emerged as a new asset 
+class, captivating investors with their potential for 
+high returns and their role in the future of finance. 
+This section explores the price dynamics of major 
+cryptocurrencies like Bitcoin and Ethereum, 
+analyzing the factors driving their volatility and the 
+implications for the broader financial market.
